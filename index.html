@@ -3,78 +3,375 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="theme-color" content="#f6f1e6" />
-<title>Games — Avdhesh</title>
-<meta name="description" content="Two games by Avdhesh Kumar Sharma: Furious Feathers, a physics slingshot, and Good Boy, a Unity narrative vertical slice." />
+<meta name="theme-color" content="#f5e11b" />
+<title>Two games, one shelf — Avdhesh</title>
+<meta name="description" content="Two games by Avdhesh Kumar Sharma: Furious Feathers, a paper-and-ink physics slingshot, and Good Boy, a Unity 6 narrative vertical slice." />
+<meta property="og:title" content="Two games, one shelf." />
+<meta property="og:description" content="Furious Feathers and Good Boy — two games by Avdhesh Kumar Sharma." />
+<meta property="og:image" content="https://avdh512.github.io/games/assets/banner.jpg" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<main class="page">
-  <header class="topline">
-    <span>AVDHES KUMAR SHARMA</span>
-    <span>TWO GAMES · TWO REPOS</span>
+
+<section class="hero">
+  <header class="topbar">
+    <a class="brand" href="index.html">avdh<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#furious">Furious Feathers</a>
+      <a href="#good-boy">Good Boy</a>
+      <a href="#shelf">The shelf</a>
+    </nav>
+    <a class="pill dark" href="https://github.com/Avdh512/games" target="_blank" rel="noopener">GitHub <span class="arrow">↗</span></a>
   </header>
 
-  <section class="intro">
-    <h1>Two games.</h1>
-    <p class="lede">A paper-and-ink physics slingshot and a quiet story about a dog.
-      Different worlds, each in its own repository.</p>
-  </section>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="kicker black">TWO GAMES · ONE SHELF · BY AVDHESH</div>
+      <h1>Two games.<br><span class="dot">One shelf.</span></h1>
+    </div>
+    <div class="hero-aside">
+      <p>Furious Feathers is a physics problem you can throw. Good Boy is a dog who cannot
+        change what happens. One runs in your browser; one lives in Unity 6.</p>
+      <div class="hero-actions">
+        <a class="pill dark" href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">Play Furious Feathers <span class="arrow">↗</span></a>
+        <a class="textlink" href="#good-boy">Meet Good Boy <span>↓</span></a>
+      </div>
+      <p class="tiny">Two games. Two repositories. No monorepo.</p>
+    </div>
+  </div>
 
-  <section class="cards">
-    <article class="game-card">
-      <a class="card-media" href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">
-        <img src="assets/ff-impact.jpg" alt="Furious Feathers — slow-motion TNT chain reaction" />
-      </a>
-      <div class="card-body">
-        <div class="card-kicker">WEB · PHYSICS · 30 LEVELS</div>
-        <h2>Furious Feathers</h2>
-        <p>Drag the ball back and let physics do the rest. Pine, ice, stone, TNT,
-          five birds with powers, slow motion, and an engineering-study HUD.</p>
-        <div class="card-actions">
-          <a class="btn primary" href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">Play</a>
-          <a class="btn" href="https://github.com/Avdh512/furious-feathers" target="_blank" rel="noopener">Repository</a>
+  <div class="hero-art">
+    <svg viewBox="0 0 1440 520" role="img" aria-labelledby="landTitle">
+      <title id="landTitle">A slingshot and pigs on one riverbank; Biscuit the dog and a French village house on the other.</title>
+
+      <!-- banks -->
+      <path d="M0 500 L0 362 C 90 342 210 368 320 356 C 440 343 520 374 560 404 L560 500 Z" fill="#5f9e46" stroke="#1d1a14" stroke-width="2.5"/>
+      <path d="M1440 500 L1440 360 C 1360 344 1270 372 1180 360 C 1110 350 1060 380 1020 404 L1020 500 Z" fill="#5f9e46" stroke="#1d1a14" stroke-width="2.5"/>
+      <path d="M548 500 L560 404 C 650 380 900 382 1010 404 L1024 500 Z" fill="#58bedc" stroke="#1d1a14" stroke-width="2.5"/>
+
+      <!-- grass tufts -->
+      <g stroke="#3f7a32" stroke-width="2" stroke-linecap="round" fill="none">
+        <path d="M24 398 q-4 -18 6 -28 M34 398 q2 -22 12 -28 M44 398 q6 -14 18 -18"/>
+        <path d="M320 386 q-3 -16 6 -24 M330 386 q4 -20 13 -24"/>
+        <path d="M1090 396 q-3 -16 6 -24 M1100 396 q4 -20 13 -24 M1110 396 q5 -12 16 -16"/>
+        <path d="M1408 398 q-3 -18 6 -26 M1418 398 q4 -16 14 -20"/>
+      </g>
+
+      <!-- river ripples -->
+      <g stroke="#fffdf4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".85">
+        <path d="M628 450 q26 -7 52 0 t52 0"/>
+        <path d="M700 474 q24 -6 48 0 t48 0"/>
+        <path d="M880 462 q24 -6 48 0 t48 0"/>
+      </g>
+
+      <!-- left bank: slingshot -->
+      <g stroke-linecap="round" fill="none">
+        <path d="M170 388 L170 280" stroke="#1d1a14" stroke-width="17"/>
+        <path d="M170 388 L170 280" stroke="#a97443" stroke-width="10"/>
+        <path d="M170 284 L138 212" stroke="#1d1a14" stroke-width="15"/>
+        <path d="M170 284 L138 212" stroke="#a97443" stroke-width="9"/>
+        <path d="M170 284 L204 212" stroke="#1d1a14" stroke-width="15"/>
+        <path d="M170 284 L204 212" stroke="#a97443" stroke-width="9"/>
+        <path d="M138 212 L262 194" stroke="#9c4038" stroke-width="5"/>
+        <path d="M204 212 L262 194" stroke="#9c4038" stroke-width="5"/>
+      </g>
+      <circle cx="274" cy="190" r="23" fill="#b23a34" stroke="#1d1a14" stroke-width="2.5"/>
+      <ellipse cx="266" cy="181" rx="6" ry="4.5" fill="#d2695f" opacity=".8"/>
+
+      <!-- dots to the village -->
+      <path d="M300 180 Q 560 52 840 236 T 1120 320" fill="none" stroke="#2b59d8" stroke-width="3.5" stroke-dasharray="3 8" opacity=".9"/>
+
+      <!-- left props: pigs, blocks, TNT -->
+      <g>
+        <rect x="34" y="344" width="28" height="50" fill="#e6cca1" stroke="#1d1a14" stroke-width="2.5"/>
+        <rect x="76" y="344" width="28" height="50" fill="#e6cca1" stroke="#1d1a14" stroke-width="2.5"/>
+        <rect x="22" y="326" width="92" height="20" fill="#e6cca1" stroke="#1d1a14" stroke-width="2.5"/>
+        <rect x="62" y="296" width="28" height="30" fill="#e6cca1" stroke="#1d1a14" stroke-width="2.5"/>
+        <circle cx="70" cy="366" r="16" fill="#6cc24a" stroke="#1d1a14" stroke-width="2.2"/>
+        <circle cx="76" cy="308" r="12" fill="#6cc24a" stroke="#1d1a14" stroke-width="2.2"/>
+      </g>
+      <g transform="translate(218 346)">
+        <rect width="38" height="38" fill="#e7d7b5" stroke="#1d1a14" stroke-width="2.2"/>
+        <rect y="13" width="38" height="12" fill="#b23a34"/>
+        <text x="19" y="23" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#fffdf4">TNT</text>
+      </g>
+
+      <!-- village house -->
+      <g>
+        <rect x="1150" y="252" width="170" height="128" fill="#fff7e6" stroke="#1d1a14" stroke-width="2.5"/>
+        <path d="M1134 254 L1235 188 L1336 254 Z" fill="#b55a3c" stroke="#1d1a14" stroke-width="2.5"/>
+        <rect x="1210" y="316" width="34" height="64" fill="#8b5a2b" stroke="#1d1a14" stroke-width="2.2"/>
+        <rect x="1170" y="282" width="28" height="30" fill="#b8dde8" stroke="#1d1a14" stroke-width="2"/>
+        <rect x="1275" y="282" width="28" height="30" fill="#b8dde8" stroke="#1d1a14" stroke-width="2"/>
+        <rect x="1286" y="210" width="16" height="36" fill="#8b5a2b" stroke="#1d1a14" stroke-width="2"/>
+        <circle cx="1235" cy="322" r="2.5" fill="#1d1a14"/>
+      </g>
+
+      <!-- tree -->
+      <g>
+        <rect x="1368" y="318" width="12" height="76" fill="#8b5a2b" stroke="#1d1a14" stroke-width="2"/>
+        <circle cx="1374" cy="300" r="38" fill="#4c8b3f" stroke="#1d1a14" stroke-width="2.5"/>
+        <circle cx="1344" cy="318" r="26" fill="#4c8b3f" stroke="#1d1a14" stroke-width="2.5"/>
+        <circle cx="1404" cy="316" r="24" fill="#4c8b3f" stroke="#1d1a14" stroke-width="2.5"/>
+      </g>
+
+      <!-- Biscuit -->
+      <g>
+        <ellipse cx="1232" cy="380" rx="27" ry="16" fill="#d9a66b" stroke="#1d1a14" stroke-width="2.3"/>
+        <circle cx="1206" cy="354" r="14" fill="#d9a66b" stroke="#1d1a14" stroke-width="2.3"/>
+        <path d="M1194 346 q-10 -13 2 -17 q8 4 4 19" fill="#9a6a3a" stroke="#1d1a14" stroke-width="2"/>
+        <path d="M1215 344 q8 -12 16 -4 q2 8 -8 10" fill="#9a6a3a" stroke="#1d1a14" stroke-width="2"/>
+        <circle cx="1201" cy="353" r="2" fill="#1d1a14"/>
+        <path d="M1198 361 q6 4 12 0" fill="none" stroke="#1d1a14" stroke-width="1.6" stroke-linecap="round"/>
+        <rect x="1208" y="366" width="19" height="4" rx="2" fill="#d9462f"/>
+        <path d="M1258 376 q13 -8 17 3" fill="none" stroke="#1d1a14" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M1220 393 v13 M1241 393 v13" stroke="#1d1a14" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- lantern -->
+      <g>
+        <line x1="1108" y1="380" x2="1108" y2="286" stroke="#1d1a14" stroke-width="2"/>
+        <rect x="1096" y="264" width="24" height="26" fill="#f5e11b" stroke="#1d1a14" stroke-width="2"/>
+        <path d="M1096 264 l12 -12 l12 12" fill="#1d1a14"/>
+      </g>
+
+      <!-- reeds -->
+      <g stroke="#2f6a29" stroke-width="2.5" stroke-linecap="round" fill="none">
+        <path d="M558 418 q8 -34 2 -52 M570 420 q12 -28 8 -46 M582 424 q6 -22 2 -34"/>
+        <path d="M1004 418 q-8 -34 -2 -52 M992 420 q-12 -28 -8 -46 M980 424 q-6 -22 -2 -34"/>
+      </g>
+
+      <!-- paper boat -->
+      <g>
+        <path d="M716 424 L804 424 L786 448 L736 448 Z" fill="#fffdf4" stroke="#1d1a14" stroke-width="2.3"/>
+        <path d="M760 424 L760 392 L792 424 Z" fill="#fffdf4" stroke="#1d1a14" stroke-width="2.3"/>
+        <line x1="760" y1="392" x2="760" y2="424" stroke="#1d1a14" stroke-width="1.6"/>
+        <path d="M706 454 q54 8 108 0" fill="none" stroke="#fffdf4" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <!-- sky birds -->
+      <g stroke="#1d1a14" stroke-width="1.6" stroke-linecap="round" fill="none">
+        <path d="M1040 70 q6 -7 12 0 q6 -7 12 0"/>
+        <path d="M1082 48 q5 -6 10 0 q5 -6 10 0"/>
+      </g>
+
+      <!-- tags -->
+      <g>
+        <g>
+          <rect x="44" y="146" width="112" height="32" rx="2" fill="#fffdf4" stroke="#1d1a14" stroke-width="1.5"/>
+          <text x="56" y="167" font-family="Inter, sans-serif" font-size="13" fill="#141414">slingshot</text>
+          <line x1="56" y1="171" x2="144" y2="171" stroke="#2b59d8" stroke-width="3" stroke-dasharray="2 4"/>
+          <line x1="140" y1="178" x2="168" y2="248" stroke="#1d1a14" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="18" y="236" width="70" height="30" rx="2" fill="#fffdf4" stroke="#1d1a14" stroke-width="1.5"/>
+          <text x="29" y="256" font-family="Inter, sans-serif" font-size="13" fill="#141414">pigs</text>
+          <line x1="29" y1="260" x2="78" y2="260" stroke="#2b59d8" stroke-width="3" stroke-dasharray="2 4"/>
+          <line x1="78" y1="266" x2="74" y2="328" stroke="#1d1a14" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="250" y="286" width="62" height="30" rx="2" fill="#fffdf4" stroke="#1d1a14" stroke-width="1.5"/>
+          <text x="261" y="306" font-family="Inter, sans-serif" font-size="13" fill="#141414">TNT</text>
+          <line x1="261" y1="310" x2="302" y2="310" stroke="#2b59d8" stroke-width="3" stroke-dasharray="2 4"/>
+          <line x1="258" y1="316" x2="240" y2="346" stroke="#1d1a14" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="426" y="92" width="150" height="32" rx="2" fill="#fffdf4" stroke="#1d1a14" stroke-width="1.5"/>
+          <text x="438" y="113" font-family="Inter, sans-serif" font-size="13" fill="#141414">the long shot</text>
+          <line x1="438" y1="117" x2="566" y2="117" stroke="#2b59d8" stroke-width="3" stroke-dasharray="2 4"/>
+          <line x1="540" y1="124" x2="560" y2="166" stroke="#1d1a14" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="664" y="336" width="150" height="32" rx="2" fill="#fffdf4" stroke="#1d1a14" stroke-width="1.5"/>
+          <text x="676" y="357" font-family="Inter, sans-serif" font-size="13" fill="#141414">one more level</text>
+          <line x1="676" y1="361" x2="804" y2="361" stroke="#2b59d8" stroke-width="3" stroke-dasharray="2 4"/>
+          <line x1="760" y1="368" x2="760" y2="414" stroke="#1d1a14" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="1092" y="94" width="122" height="32" rx="2" fill="#fffdf4" stroke="#1d1a14" stroke-width="1.5"/>
+          <text x="1104" y="115" font-family="Inter, sans-serif" font-size="13" fill="#141414">Saint-Aulne</text>
+          <line x1="1104" y1="119" x2="1202" y2="119" stroke="#2b59d8" stroke-width="3" stroke-dasharray="2 4"/>
+          <line x1="1210" y1="126" x2="1232" y2="186" stroke="#1d1a14" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="1310" y="298" width="88" height="30" rx="2" fill="#fffdf4" stroke="#1d1a14" stroke-width="1.5"/>
+          <text x="1321" y="318" font-family="Inter, sans-serif" font-size="13" fill="#141414">Biscuit</text>
+          <line x1="1321" y1="322" x2="1386" y2="322" stroke="#2b59d8" stroke-width="3" stroke-dasharray="2 4"/>
+          <line x1="1310" y1="314" x2="1262" y2="356" stroke="#1d1a14" stroke-width="1.2"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="section white" id="furious">
+  <div class="wrap">
+    <div class="kicker">01 · FURIOUS FEATHERS · BROWSER</div>
+    <h2>Physics that waits<br><span class="dot">under the line.</span></h2>
+    <p class="lede">A slingshot, thirty levels, and a world made of pine, ice, and stone.
+      Pull the ball back; the tower tells you what happened. Tap in flight to use the bird's
+      power. The help is the dotted line — and it is always right.</p>
+
+    <div class="two-col">
+      <div>
+        <ul class="features">
+          <li><span class="num">01</span><div><strong>Drag any shot.</strong><p>The dotted arc is the actual trajectory, not a hint. Aim with it, then let go.</p></div></li>
+          <li><span class="num">02</span><div><strong>Tap for the power.</strong><p>Boost, split, drop an egg, or detonate. Five birds, five ways to change the collapse.</p></div></li>
+          <li><span class="num">03</span><div><strong>Read the wreckage.</strong><p>Launch angle, kinetic energy, material stress, and a report at the end. The numbers are the fun.</p></div></li>
+        </ul>
+        <div class="actions">
+          <a class="pill blue" href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">Play in browser <span class="arrow">↗</span></a>
+          <a class="textlink" href="https://github.com/Avdh512/furious-feathers" target="_blank" rel="noopener">Source on GitHub ↗</a>
         </div>
-        <div class="card-links">
-          <a href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">GitHub Pages</a>
-          <span>·</span>
-          <a href="https://furious-feathers-avdh.surge.sh/" target="_blank" rel="noopener">Surge</a>
+        <div class="minis">
+          <span>30 levels</span><span>5 birds</span><span>TNT chain reactions</span><span>Matter.js</span>
         </div>
       </div>
-    </article>
 
-    <article class="game-card">
-      <a class="card-media" href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">
-        <img src="assets/good-boy.png" alt="Good Boy — Biscuit the dog in Saint-Aulne" />
-      </a>
-      <div class="card-body">
-        <div class="card-kicker">UNITY 6 · NARRATIVE</div>
-        <h2>Good Boy</h2>
-        <p>Saint-Aulne, August 1914. Four days, one goodbye. You are Biscuit.
-          Move, sniff, bark, jump, and nuzzle. You cannot speak.</p>
-        <div class="card-actions">
-          <a class="btn primary" href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">View repository</a>
-          <a class="btn" href="https://github.com/Avdh512/good-boy#readme" target="_blank" rel="noopener">Read devlog</a>
-        </div>
-        <div class="card-links">
-          <span>Unity 6.6</span>
-          <span>·</span>
-          <span>20–30 min</span>
-          <span>·</span>
-          <span>MIT</span>
-        </div>
+      <figure class="sample">
+        <img src="assets/ff-launch.jpg" alt="Furious Feathers launch readout with velocity vector, angle and kinetic energy" />
+        <figcaption>
+          <span class="sample-kicker">THE LAUNCH, MEASURED</span>
+          <span>v₁ = 21.2 m/s at θ₁ = 38.1° · KE = 169 J</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section blue" id="physics">
+  <div class="wrap">
+    <div class="kicker">THE NOTES</div>
+    <h2>How it works,<br>in physics terms.</h2>
+    <p class="lede light">Furious Feathers is a toy simulation dressed as a physics problem.
+      Here is the whole idea in four entries.</p>
+
+    <div class="terms">
+      <div class="term">
+        <h3>force <em>noun</em></h3>
+        <p>A pull on the pouch. The pouch pulls back. Somewhere, a beam notices.</p>
       </div>
-    </article>
-  </section>
+      <div class="term">
+        <h3>energy <em>noun</em></h3>
+        <p>What the stretch stores. It leaves as speed, noise, and a tower folding in slow motion.</p>
+      </div>
+      <div class="term">
+        <h3>torque <em>noun</em></h3>
+        <p>The reason a beam that should stay put slowly turns into a ramp.</p>
+      </div>
+      <div class="term">
+        <h3>chaos <em>noun</em></h3>
+        <p>A one-centimetre change in aim. A completely different afternoon.</p>
+      </div>
+    </div>
 
-  <footer class="site-foot">
-    <p>This is an index, not a monorepo. Each game lives in its own repository.</p>
-    <p><a href="https://github.com/Avdh512" target="_blank" rel="noopener">github.com/Avdh512</a></p>
-  </footer>
-</main>
+    <div class="chart-card">
+      <div class="chart-copy">
+        <h3>One shot, one graph.</h3>
+        <p>The dotted line is the predicted path. The graph is the force in the bands.
+          The report tells you what the collapse cost.</p>
+        <div class="launch-line">v₁ = 21.2 m/s at θ₁ = 38.1° <span>·</span> KE = 169 J</div>
+      </div>
+      <div class="chart">
+        <div class="chart-title">pigs per launch <span>illustrative</span></div>
+        <div class="bars">
+          <div class="bar"><i style="height:62%"></i><b>0</b><span>8</span></div>
+          <div class="bar"><i style="height:100%"></i><b>1</b><span>13</span></div>
+          <div class="bar best"><i style="height:77%"></i><b>2</b><span>10</span></div>
+          <div class="bar"><i style="height:31%"></i><b>3</b><span>4</span></div>
+          <div class="bar"><i style="height:15%"></i><b>4+</b><span>2</span></div>
+        </div>
+        <div class="chart-note">A sample run. Your collapse will be different.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section white" id="good-boy">
+  <div class="wrap">
+    <div class="kicker">02 · GOOD BOY · UNITY 6</div>
+    <h2>A story that<br>waits for you.</h2>
+    <p class="lede">Saint-Aulne, August 1914. Four days, one goodbye. You are Biscuit.
+      You can move, sniff, bark, jump, and nuzzle. <em>You cannot speak.</em></p>
+
+    <div class="two-col gb-grid">
+      <figure class="photo-card">
+        <img src="assets/good-boy-walk.gif" alt="Biscuit the dog walking through the village of Saint-Aulne" />
+        <figcaption>Biscuit · Saint-Aulne, August 1914</figcaption>
+      </figure>
+      <div>
+        <ul class="features">
+          <li><span class="num">01</span><div><strong>Five verbs.</strong><p>Move, sniff, bark, jump, nuzzle. No combat, no dialogue tree, no fail state.</p></div></li>
+          <li><span class="num">02</span><div><strong>No timers. No scores.</strong><p>Nothing flashes, counts down, or asks to be collected. Just the next day.</p></div></li>
+          <li><span class="num">03</span><div><strong>20–30 minutes.</strong><p>One quiet run, or longer if you sniff everything and nuzzle every villager.</p></div></li>
+        </ul>
+        <div class="actions">
+          <a class="pill red" href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">Open the Good Boy repo <span class="arrow">↗</span></a>
+          <a class="textlink" href="https://github.com/Avdh512/good-boy#readme" target="_blank" rel="noopener">Read the devlog ↗</a>
+        </div>
+        <p class="tiny">Unity 6.6 source · no WebGL build · MIT</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section yellow" id="shelf">
+  <div class="wrap">
+    <div class="kicker black">THE SHELF</div>
+    <h2>A shelf,<br>not a feed.</h2>
+    <p class="lede">Two finished things, each with its own repository. No endless scroll;
+      just two doors.</p>
+
+    <div class="shelf-grid">
+      <a class="book" href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">
+        <img src="assets/ff-impact.jpg" alt="Furious Feathers — TNT chain reaction" />
+        <span class="book-kicker">BROWSER · 30 LEVELS</span>
+        <span class="book-title">Furious Feathers</span>
+        <span class="book-cta">Play <span class="arrow">↗</span></span>
+      </a>
+      <a class="book good" href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">
+        <img src="assets/good-boy.png" alt="Good Boy — Biscuit in Saint-Aulne" />
+        <span class="book-kicker">UNITY 6 · NARRATIVE</span>
+        <span class="book-title">Good Boy</span>
+        <span class="book-cta">Repository <span class="arrow">↗</span></span>
+      </a>
+    </div>
+    <div class="shelf-wood"></div>
+  </div>
+</section>
+
+<section class="section red">
+  <div class="wrap center">
+    <h2>Pick a game.<br>Start playing.</h2>
+    <p class="lede light center">Furious Feathers is playable right now. Good Boy is a Unity 6
+      project — open the repo and take it to Unity.</p>
+    <div class="actions center">
+      <a class="pill cream" href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">Play Furious Feathers <span class="arrow">↗</span></a>
+      <a class="pill outline" href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">Good Boy repo <span class="arrow">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand light" href="index.html">avdh<span>.</span></a>
+      <p class="foot-note">Two games, two repositories. Built by Avdhesh Kumar Sharma.</p>
+    </div>
+    <div class="foot-grid">
+      <div><h4>Games</h4><a href="https://github.com/Avdh512/furious-feathers" target="_blank" rel="noopener">Furious Feathers</a><a href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">Good Boy</a></div>
+      <div><h4>Live</h4><a href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">Furious Feathers</a><a href="https://furious-feathers-avdh.surge.sh/" target="_blank" rel="noopener">Surge mirror</a></div>
+      <div><h4>Source</h4><a href="https://github.com/Avdh512/furious-feathers" target="_blank" rel="noopener">furious-feathers</a><a href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">good-boy</a><a href="https://github.com/Avdh512/games" target="_blank" rel="noopener">this index</a></div>
+      <div><h4>Made by</h4><a href="https://github.com/Avdh512" target="_blank" rel="noopener">github.com/Avdh512</a><span class="muted">© 2026</span></div>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>
