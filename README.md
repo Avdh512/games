@@ -1,21 +1,23 @@
 <p align="center">
   <a href="https://avdh512.github.io/games/">
-    <img src="assets/banner.jpg" alt="Two games, one shelf — Furious Feathers and Good Boy" width="100%">
+    <img src="assets/banner.jpg" alt="Three games, one shelf — Furious Feathers, Good Boy and AFTERMILES" width="100%">
   </a>
 </p>
 
-<p align="center"><sub>TWO GAMES · TWO REPOSITORIES · BY AVDHESH KUMAR SHARMA</sub></p>
+<p align="center"><sub>THREE GAMES · THREE REPOSITORIES · BY AVDHESH KUMAR SHARMA</sub></p>
 
-<p align="center"><em>A paper-and-ink physics slingshot and a quiet story about a dog.<br>
-One runs in your browser. One lives in Unity 6.</em></p>
+<p align="center"><em>A paper-and-ink physics slingshot, a quiet story about a dog,<br>
+and a dead pickup on one long road north.<br>
+Two run in your browser. One lives in Unity 6.</em></p>
 
 <p align="center">
   <a href="https://avdh512.github.io/games/"><img alt="Live index" src="https://img.shields.io/badge/LIVE_INDEX-f5e11b?style=for-the-badge&labelColor=141414&color=f5e11b"></a>
   <a href="https://avdh512.github.io/furious-feathers/"><img alt="Play Furious Feathers" src="https://img.shields.io/badge/PLAY_FURIOUS_FEATHERS-2b59d8?style=for-the-badge&labelColor=2b59d8"></a>
   <a href="https://github.com/Avdh512/good-boy"><img alt="Good Boy repository" src="https://img.shields.io/badge/GOOD_BOY_REPO-d9462f?style=for-the-badge&labelColor=d9462f"></a>
+  <a href="https://aftermiles-avdh.surge.sh"><img alt="Play AFTERMILES" src="https://img.shields.io/badge/PLAY_AFTERMILES-c9a227?style=for-the-badge&labelColor=141414"></a>
 </p>
 
-> **This is an index, not a monorepo.** The two games live in their own repositories.
+> **This is an index, not a monorepo.** The three games live in their own repositories.
 > This repo only holds the README, a landing page, and preview images.
 
 ---
@@ -91,15 +93,43 @@ bark, jump, and nuzzle. *You cannot speak.*
 
 ---
 
+## 03 · AFTERMILES
+
+### One road. One small toy.
+
+<p align="center">
+  <img src="assets/aftermiles-drive.gif" alt="AFTERMILES — driving north in the rain" width="100%">
+</p>
+
+The pickup is dead. The battery and the fuel can are in the Harlow garage, 100
+metres north. After that, the highway keeps going. First-person and
+third-person, rain, night, and a handheld toy with a cracked screen.
+
+**Repair it, then drive.** Carry the battery and fuel back, install them, start the engine, head north.
+
+**Two cameras.** First-person for the quiet. Third-person to see the survivor and the truck. Toggle with `T`.
+
+**Small things.** MILO on the dashboard, ten original radio tracks, a map, a field log, photographs, a cassette and a letter.
+
+<p>
+<a href="https://aftermiles-avdh.surge.sh"><b>Play in browser ↗</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/Avdh512/aftermiles"><b>Source ↗</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/Avdh512/aftermiles/releases"><b>Builds ↗</b></a>
+</p>
+
+<sub>Three.js · Vite · original score · MIT</sub>
+
+---
+
 ## The shelf
 
-| | |
-|:--:|:--:|
-| <a href="https://avdh512.github.io/furious-feathers/"><img src="assets/ff-impact.jpg" alt="Furious Feathers" width="100%"></a> | <a href="https://github.com/Avdh512/good-boy"><img src="assets/good-boy.png" alt="Good Boy" width="100%"></a> |
-| **Furious Feathers**<br>30 levels · browser | **Good Boy**<br>Unity 6 · narrative |
-| [Play](https://avdh512.github.io/furious-feathers/) · [Source](https://github.com/Avdh512/furious-feathers) | [Repository](https://github.com/Avdh512/good-boy) |
+| | | |
+|:--:|:--:|:--:|
+| <a href="https://avdh512.github.io/furious-feathers/"><img src="assets/ff-impact.jpg" alt="Furious Feathers" width="100%"></a> | <a href="https://github.com/Avdh512/good-boy"><img src="assets/good-boy.png" alt="Good Boy" width="100%"></a> | <a href="https://aftermiles-avdh.surge.sh"><img src="assets/aftermiles-drive.gif" alt="AFTERMILES" width="100%"></a> |
+| **Furious Feathers**<br>30 levels · browser | **Good Boy**<br>Unity 6 · narrative | **AFTERMILES**<br>road game · browser |
+| [Play](https://avdh512.github.io/furious-feathers/) · [Source](https://github.com/Avdh512/furious-feathers) | [Repository](https://github.com/Avdh512/good-boy) | [Play](https://aftermiles-avdh.surge.sh) · [Source](https://github.com/Avdh512/aftermiles) |
 
-<p align="center"><sub>Two finished things, each with its own repository. No endless scroll; just two doors.</sub></p>
+<p align="center"><sub>Three finished things, each with its own repository. No endless scroll; just three doors.</sub></p>
 
 ---
 
