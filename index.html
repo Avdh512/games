@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#f5e11b" />
-<title>Three games, one shelf — Avdhesh</title>
-<meta name="description" content="Three games by Avdhesh Kumar Sharma: Furious Feathers, a paper-and-ink physics slingshot; Good Boy, a Unity 6 narrative vertical slice; and AFTERMILES, a quiet browser road game." />
-<meta property="og:title" content="Three games, one shelf." />
-<meta property="og:description" content="Furious Feathers, Good Boy and AFTERMILES — three games by Avdhesh Kumar Sharma." />
+<title>Four games, one shelf - Avdhesh</title>
+<meta name="description" content="Four games by Avdhesh Kumar Sharma: Furious Feathers, Good Boy, AFTERMILES and STONEHOLD - a Jolt + Recast physics defense game." />
+<meta property="og:title" content="Four games, one shelf." />
+<meta property="og:description" content="Furious Feathers, Good Boy, AFTERMILES and STONEHOLD - four games by Avdhesh Kumar Sharma." />
 <meta property="og:image" content="https://avdh512.github.io/games/assets/banner.jpg" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -26,6 +26,7 @@
       <a href="#furious">Furious Feathers</a>
       <a href="#good-boy">Good Boy</a>
       <a href="#aftermiles">AFTERMILES</a>
+      <a href="#stonehold">STONEHOLD</a>
       <a href="#shelf">The shelf</a>
     </nav>
     <a class="pill dark" href="https://github.com/Avdh512/games" target="_blank" rel="noopener">GitHub <span class="arrow">↗</span></a>
@@ -33,18 +34,18 @@
 
   <div class="hero-grid">
     <div class="hero-copy">
-      <div class="kicker black">THREE GAMES · ONE SHELF · BY AVDHESH</div>
-      <h1>Three games.<br><span class="dot">One shelf.</span></h1>
+      <div class="kicker black">FOUR GAMES · ONE SHELF · BY AVDHESH</div>
+      <h1>Four games.<br><span class="dot">One shelf.</span></h1>
     </div>
     <div class="hero-aside">
       <p>Furious Feathers is a physics problem you can throw. Good Boy is a dog who cannot
-        change what happens. AFTERMILES is a dead pickup and one road north.
-        Two run in your browser; one lives in Unity 6.</p>
+        change what happens. AFTERMILES is a dead pickup and one road north. STONEHOLD is a
+        crystal, four waves and a sling full of stones. Three run in your browser; one lives in Unity 6.</p>
       <div class="hero-actions">
         <a class="pill dark" href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">Play Furious Feathers <span class="arrow">↗</span></a>
-        <a class="textlink" href="#aftermiles">Meet AFTERMILES <span>↓</span></a>
+        <a class="textlink" href="#stonehold">Meet STONEHOLD <span>↓</span></a>
       </div>
-      <p class="tiny">Three games. Three repositories. No monorepo.</p>
+      <p class="tiny">Four games. Four repositories. No monorepo.</p>
     </div>
   </div>
 
@@ -353,12 +354,41 @@
   </div>
 </section>
 
+<section class="section white" id="stonehold">
+  <div class="wrap">
+    <div class="kicker">04 · STONEHOLD · BROWSER</div>
+    <h2>One crystal.<br>Four waves.</h2>
+    <p class="lede">The last light is a voxel crystal in the middle of a stone ring.
+      Raiders path through the gates with Recast NavMesh. Your sling throws real Jolt
+      rigid bodies. Hold to charge, release to break stone.</p>
+
+    <div class="two-col">
+      <figure class="photo-card">
+        <img src="assets/stonehold-preview.png" alt="STONEHOLD — the crystal and two raiders inside the ring" />
+        <figcaption>The last light · wave one · two raiders inside</figcaption>
+      </figure>
+      <div>
+        <ul class="features">
+          <li><span class="num">01</span><div><strong>Physics, not hit points.</strong><p>Every stone is a Jolt projectile. Walls, ground, debris and bodies all collide for real.</p></div></li>
+          <li><span class="num">02</span><div><strong>They path the gates.</strong><p>Recast builds the arena navmesh, adds the wall boxes as obstacles, and runs the raiders as a crowd.</p></div></li>
+          <li><span class="num">03</span><div><strong>The crystal chips.</strong><p>Each hit removes visible voxels. Four waves: 3, 5, 7, 9. The light can mend between waves — but not forever.</p></div></li>
+        </ul>
+        <div class="actions">
+          <a class="pill blue" href="https://stonehold-avdh.surge.sh" target="_blank" rel="noopener">Play STONEHOLD <span class="arrow">↗</span></a>
+          <a class="textlink" href="https://github.com/Avdh512/stonehold" target="_blank" rel="noopener">Source on GitHub ↗</a>
+        </div>
+        <p class="tiny">Jolt Physics · Recast Navigation · voxel destruction · MIT</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section yellow" id="shelf">
   <div class="wrap">
     <div class="kicker black">THE SHELF</div>
     <h2>A shelf,<br>not a feed.</h2>
-    <p class="lede">Three finished things, each with its own repository. No endless scroll;
-      just three doors.</p>
+    <p class="lede">Four finished things, each with its own repository. No endless scroll;
+      just four doors.</p>
 
     <div class="shelf-grid">
       <a class="book" href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">
@@ -379,6 +409,12 @@
         <span class="book-title">AFTERMILES</span>
         <span class="book-cta">Play <span class="arrow">↗</span></span>
       </a>
+      <a class="book stone" href="https://stonehold-avdh.surge.sh" target="_blank" rel="noopener">
+        <img src="assets/stonehold-preview.png" alt="STONEHOLD — one crystal, four waves" />
+        <span class="book-kicker">BROWSER · PHYSICS DEFENSE</span>
+        <span class="book-title">STONEHOLD</span>
+        <span class="book-cta">Play <span class="arrow">↗</span></span>
+      </a>
     </div>
     <div class="shelf-wood"></div>
   </div>
@@ -387,11 +423,12 @@
 <section class="section red">
   <div class="wrap center">
     <h2>Pick a game.<br>Start playing.</h2>
-    <p class="lede light center">Furious Feathers and AFTERMILES are playable right now.
+    <p class="lede light center">Furious Feathers, AFTERMILES and STONEHOLD are playable right now.
       Good Boy is a Unity 6 project — open the repo and take it to Unity.</p>
     <div class="actions center">
       <a class="pill cream" href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">Play Furious Feathers <span class="arrow">↗</span></a>
       <a class="pill cream" href="https://aftermiles-avdh.surge.sh" target="_blank" rel="noopener">Play AFTERMILES <span class="arrow">↗</span></a>
+      <a class="pill cream" href="https://stonehold-avdh.surge.sh" target="_blank" rel="noopener">Play STONEHOLD <span class="arrow">↗</span></a>
       <a class="pill outline" href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">Good Boy repo <span class="arrow">↗</span></a>
     </div>
   </div>
@@ -401,11 +438,11 @@
   <div class="wrap">
     <div class="foot-top">
       <a class="brand light" href="index.html">avdh<span>.</span></a>
-      <p class="foot-note">Three games, three repositories. Built by Avdhesh Kumar Sharma.</p>
+      <p class="foot-note">Four games, four repositories. Built by Avdhesh Kumar Sharma.</p>
     </div>
     <div class="foot-grid">
-      <div><h4>Games</h4><a href="https://github.com/Avdh512/furious-feathers" target="_blank" rel="noopener">Furious Feathers</a><a href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">Good Boy</a><a href="https://github.com/Avdh512/aftermiles" target="_blank" rel="noopener">AFTERMILES</a></div>
-      <div><h4>Live</h4><a href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">Furious Feathers</a><a href="https://aftermiles-avdh.surge.sh" target="_blank" rel="noopener">AFTERMILES</a></div>
+      <div><h4>Games</h4><a href="https://github.com/Avdh512/furious-feathers" target="_blank" rel="noopener">Furious Feathers</a><a href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">Good Boy</a><a href="https://github.com/Avdh512/aftermiles" target="_blank" rel="noopener">AFTERMILES</a><a href="https://github.com/Avdh512/stonehold" target="_blank" rel="noopener">STONEHOLD</a></div>
+      <div><h4>Live</h4><a href="https://avdh512.github.io/furious-feathers/" target="_blank" rel="noopener">Furious Feathers</a><a href="https://aftermiles-avdh.surge.sh" target="_blank" rel="noopener">AFTERMILES</a><a href="https://stonehold-avdh.surge.sh" target="_blank" rel="noopener">STONEHOLD</a></div>
       <div><h4>Source</h4><a href="https://github.com/Avdh512/furious-feathers" target="_blank" rel="noopener">furious-feathers</a><a href="https://github.com/Avdh512/good-boy" target="_blank" rel="noopener">good-boy</a><a href="https://github.com/Avdh512/games" target="_blank" rel="noopener">this index</a></div>
       <div><h4>Made by</h4><a href="https://github.com/Avdh512" target="_blank" rel="noopener">github.com/Avdh512</a><span class="muted">© 2026</span></div>
     </div>
